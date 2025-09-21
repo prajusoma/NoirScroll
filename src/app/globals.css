@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
-/* ✅ Light mode defaults */
+/* Light mode defaults */
 :root {
-    --bg-color: 255 255 255;
-    --text-color: 0 0 0;
-    --accent-color: 37 99 235;
-    --card-bg: 245 245 245;
-    --border-color: 229 229 229;
-    --muted-text: 100 116 139; /* gray-500 */
-  }
-  
-  .dark {
-    --bg-color: 0 0 0;
-    --text-color: 255 255 255;
-    --accent-color: 147 197 253;
-    --card-bg: 24 24 27;
-    --border-color: 63 63 70;
-    --muted-text: 161 161 170;
-  }
-  
+  --bg-color: 255 255 255;
+  --text-color: 0 0 0;
+  --accent-color: 37 99 235;
+  --card-bg: 245 245 245;
+  --border-color: 229 229 229;
+  --muted-text: 100 116 139;
+  background-color: rgb(var(--bg-color)); /* ✅ prevents white flash */
+  color: rgb(var(--text-color));
+}
 
-/* Smooth transition between themes */
+.dark {
+  --bg-color: 0 0 0;
+  --text-color: 255 255 255;
+  --accent-color: 147 197 253;
+  --card-bg: 24 24 27;
+  --border-color: 63 63 70;
+  --muted-text: 161 161 170;
+  background-color: rgb(var(--bg-color));
+  color: rgb(var(--text-color));
+}
+
 html {
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
